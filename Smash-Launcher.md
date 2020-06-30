@@ -1,0 +1,3 @@
+This project was created to make the process of playing Melee through Slippi online a little easier. It automates the user.json config and keeps everything located in one window. It's in a really early development stage so many more features could be added, but I think it's still pretty cool.
+
+I've always wanted to make a cool launcher for melee to make it look like a stand alone game. When Fizzi released project slippi it felt like the perfect time to start the project, he is a legend for creating rollback in melee. I hope you like it!
